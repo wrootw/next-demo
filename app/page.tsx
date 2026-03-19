@@ -36,13 +36,15 @@ export default function Page() {
              width={1000}
              height={760}
              alt='Screenshots of the dashboard project showing desktop version'
-             className='md:block hidden'/>
+             className='md:block hidden'
+          />
           <Image 
              src={'/hero-mobile.png'}
              width={560}
              height={620}
              alt='Screenshots of the dashboard project showing mobile version'
-             className='md:hidden block'/>
+             className='md:hidden block'
+          />
         </div>
       </div>
     </main>
